@@ -1,4 +1,4 @@
-# HMA UID Fake
+# HMA UID Fake1
 
 KernelSU module that makes the uid of an app hidden by HMA (or HMA-OSS) answer as if it did
 not exist:
